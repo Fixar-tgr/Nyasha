@@ -1,0 +1,51 @@
+html::before {
+  content: 'CodePen ♥ The Web';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  font-family: monospace;
+  opacity: 0.6;
+  background: rebeccapurple;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+h1 {text-align: center;}
+h1 {color: blue;
+   text-decoration: underline;}
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  width: 800px;
+}
+h5 {color: blue;
+   text-decoration: underline;
+text-align: center;
+
+}
+
+h4 {color: blue ;
+   text-decoration: underline;
+text-align: center;}
+
+.magnus {
+  width: 100%;
+  position: center;
+}
+.chess {
+  position: center;
+  align-items: center;
+  width: 100%;
+}
+.one,.two,.three {
+    font-weight: bold;
+
+}
+li {
+    font-weight: bold;
+    color: green;
+}
